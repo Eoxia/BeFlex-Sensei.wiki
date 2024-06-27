@@ -1,0 +1,9 @@
+- Settings pour changer la page d'inscription/connexion par défaut de Sensei LMS
+- Traduction en plus pour Sensei (de moins en moins utile)
+- Style CSS pour Sensei
+- Patterns
+- Templates HTML pour le design
+- Templates PHP pour override les obsolètes de Sensei avec les fonctions do_blocks
+- Templates PHP juste en override pour améliorer les pages fixes telles que profile (attention dette technique ++)
+- Blocks pour améliorer l'interface
+- Divers add_action et add_filter
